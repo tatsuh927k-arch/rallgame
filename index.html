@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RALLGAME - WRC Inspired Rally</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">WRC Inspired Prototype</p>
+        <h1>RALLGAME</h1>
+        <p class="lead">グラベル、ターマック、スノーを駆け抜けるトップビュー・ラリーゲーム。</p>
+      </section>
+
+      <section class="game-card" aria-label="ラリーゲーム">
+        <canvas id="game" width="960" height="540" aria-label="ラリーカーゲーム画面"></canvas>
+        <div class="hud-panel">
+          <div><span>ステージ</span><strong id="stageName">Monte Snow</strong></div>
+          <div><span>速度</span><strong id="speed">0 km/h</strong></div>
+          <div><span>タイム</span><strong id="time">0.0s</strong></div>
+          <div><span>セクター</span><strong id="sector">1 / 3</strong></div>
+        </div>
+      </section>
+
+      <section class="controls">
+        <h2>操作</h2>
+        <ul>
+          <li><kbd>↑</kbd> / <kbd>W</kbd>：アクセル</li>
+          <li><kbd>↓</kbd> / <kbd>S</kbd>：ブレーキ・バック</li>
+          <li><kbd>←</kbd><kbd>→</kbd> / <kbd>A</kbd><kbd>D</kbd>：ステアリング</li>
+          <li><kbd>Space</kbd>：ハンドブレーキでドリフト</li>
+          <li><kbd>R</kbd>：ステージをリスタート</li>
+        </ul>
+      </section>
+    </main>
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
